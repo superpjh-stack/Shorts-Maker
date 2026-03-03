@@ -1,0 +1,17 @@
+{
+  "id": "msg_mock_script_001",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"integrated_script\": \"2026년 AI는 완전히 새로운 세상을 열었습니다. GPT-5의 등장으로 시작된 AI 전쟁, 의료부터 교육까지 모든 분야에 AI가 스며들었습니다. 오늘 10개의 핫한 AI Shorts로 한 번에 정리해드립니다!\", \"timeline\": [{\"index\": 0, \"source_video\": \"vid_001\", \"clip_start\": 0, \"clip_end\": 6, \"narration\": \"AI 트렌드 2026 한눈에 보기\"}, {\"index\": 1, \"source_video\": \"vid_002\", \"clip_start\": 0, \"clip_end\": 6, \"narration\": \"GPT-5 드디어 공개!\"}], \"title\": \"2026 AI 트렌드 10가지 총정리 #Shorts\", \"description\": \"2026년 가장 핫한 AI 트렌드 10가지를 60초 안에 정리했습니다. GPT-5부터 AI 로봇까지, 놓치면 손해!\", \"tags\": [\"AI\", \"인공지능\", \"트렌드\", \"GPT5\", \"Claude\", \"Shorts\", \"AI뉴스\"]}"
+    }
+  ],
+  "model": "claude-sonnet-4-6",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1200,
+    "output_tokens": 320
+  }
+}

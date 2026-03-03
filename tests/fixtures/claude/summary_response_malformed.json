@@ -1,0 +1,17 @@
+{
+  "id": "msg_mock_malformed_001",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "요약 결과: 이 영상은 AI에 관한 내용입니다. JSON 형식이 아닌 일반 텍스트로 응답합니다."
+    }
+  ],
+  "model": "claude-sonnet-4-6",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 250,
+    "output_tokens": 40
+  }
+}

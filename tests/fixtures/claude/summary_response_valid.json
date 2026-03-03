@@ -1,0 +1,17 @@
+{
+  "id": "msg_mock_summary_001",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"summary\": \"2026년 AI 트렌드의 핵심은 멀티모달 AI의 일상화입니다. GPT-5, Claude 4, Gemini 2.0이 경쟁하며 텍스트, 이미지, 음성을 통합 처리합니다.\", \"key_point\": \"멀티모달 AI 일상화\", \"timestamp_suggestion\": \"0:00-0:06\"}"
+    }
+  ],
+  "model": "claude-sonnet-4-6",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 250,
+    "output_tokens": 80
+  }
+}

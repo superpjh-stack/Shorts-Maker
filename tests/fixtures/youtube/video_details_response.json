@@ -1,0 +1,52 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "mock_etag_details",
+  "pageInfo": {
+    "totalResults": 10,
+    "resultsPerPage": 10
+  },
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "etag_detail_1",
+      "id": "vid_001",
+      "snippet": {
+        "title": "AI 트렌드 2026 핵심 정리 #Shorts",
+        "channelTitle": "테크 요약 채널"
+      },
+      "statistics": {
+        "viewCount": "125000",
+        "likeCount": "8500",
+        "commentCount": "320"
+      },
+      "contentDetails": {
+        "duration": "PT58S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "true",
+        "licensedContent": false
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "etag_detail_2",
+      "id": "vid_002",
+      "snippet": {
+        "title": "GPT-5 발표 요약 #Shorts",
+        "channelTitle": "AI 뉴스"
+      },
+      "statistics": {
+        "viewCount": "89000",
+        "likeCount": "6200",
+        "commentCount": "180"
+      },
+      "contentDetails": {
+        "duration": "PT55S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false
+      }
+    }
+  ]
+}

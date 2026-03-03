@@ -1,0 +1,9 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "mock_etag_empty",
+  "pageInfo": {
+    "totalResults": 0,
+    "resultsPerPage": 10
+  },
+  "items": []
+}

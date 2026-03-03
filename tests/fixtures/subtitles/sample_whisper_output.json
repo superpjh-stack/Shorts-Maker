@@ -1,0 +1,42 @@
+{
+  "text": "2026년 AI 트렌드의 핵심을 정리해드립니다. 멀티모달 AI가 드디어 일상에 들어왔습니다. GPT-5, Claude 4, Gemini 2.0이 서로 경쟁하며 빠르게 발전하고 있습니다. 텍스트, 이미지, 음성을 동시에 처리하는 것이 이제 기본이 됐습니다.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.5,
+      "text": "2026년 AI 트렌드의 핵심을 정리해드립니다.",
+      "tokens": [1, 2, 3],
+      "temperature": 0.0,
+      "avg_logprob": -0.25,
+      "compression_ratio": 1.2,
+      "no_speech_prob": 0.01
+    },
+    {
+      "id": 1,
+      "seek": 350,
+      "start": 3.5,
+      "end": 7.0,
+      "text": "멀티모달 AI가 드디어 일상에 들어왔습니다.",
+      "tokens": [4, 5, 6],
+      "temperature": 0.0,
+      "avg_logprob": -0.22,
+      "compression_ratio": 1.1,
+      "no_speech_prob": 0.01
+    },
+    {
+      "id": 2,
+      "seek": 700,
+      "start": 7.0,
+      "end": 12.0,
+      "text": "GPT-5, Claude 4, Gemini 2.0이 서로 경쟁하며 빠르게 발전하고 있습니다.",
+      "tokens": [7, 8, 9],
+      "temperature": 0.0,
+      "avg_logprob": -0.28,
+      "compression_ratio": 1.3,
+      "no_speech_prob": 0.02
+    }
+  ],
+  "language": "ko"
+}

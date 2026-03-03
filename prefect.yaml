@@ -1,0 +1,16 @@
+name: shorts-maker
+prefect-version: 3.0.0
+
+build: null
+
+push: null
+
+pull:
+  - prefect.deployments.steps.set_working_directory:
+      directory: .
+
+deployments:
+  - name: shorts-maker-pipeline
+    entrypoint: src/shorts_maker/workflows/pipeline.py:create_shorts
+    work_pool:
+      name: default-agent-pool

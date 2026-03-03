@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* -- Basic Zinc palette (light) -- */
+    --background:        0 0% 100%;
+    --foreground:        240 10% 3.9%;
+    --card:              0 0% 100%;
+    --card-foreground:   240 10% 3.9%;
+    --popover:           0 0% 100%;
+    --popover-foreground:240 10% 3.9%;
+    --primary:           240 5.9% 10%;
+    --primary-foreground:0 0% 98%;
+    --secondary:         240 4.8% 95.9%;
+    --secondary-foreground:240 5.9% 10%;
+    --muted:             240 4.8% 95.9%;
+    --muted-foreground:  240 3.8% 46.1%;
+    --accent:            240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive:       0 84.2% 60.2%;
+    --destructive-foreground:0 0% 98%;
+    --border:            240 5.9% 90%;
+    --input:             240 5.9% 90%;
+    --ring:              240 5.9% 10%;
+    --radius:            0.5rem;
+
+    /* -- Brand point color (Indigo-Violet gradient) -- */
+    --brand-from:        238 84% 67%;
+    --brand-to:          271 91% 65%;
+    --brand-mid:         255 86% 66%;
+
+    /* -- Status color system -- */
+    --status-pending:    240 5% 64.9%;
+    --status-running:    217 91% 60%;
+    --status-done:       142 71% 45%;
+    --status-error:      0 84.2% 60.2%;
+
+    /* -- Glassmorphism -- */
+    --glass-bg:          0 0% 100% / 0.7;
+    --glass-border:      240 5.9% 90% / 0.8;
+
+    /* -- Progress bar gradient -- */
+    --progress-from:     238 84% 67%;
+    --progress-to:       271 91% 65%;
+  }
+
+  .dark {
+    /* -- Basic Zinc palette (dark) -- */
+    --background:        240 10% 3.9%;
+    --foreground:        0 0% 98%;
+    --card:              240 10% 5.5%;
+    --card-foreground:   0 0% 98%;
+    --popover:           240 10% 5.5%;
+    --popover-foreground:0 0% 98%;
+    --primary:           0 0% 98%;
+    --primary-foreground:240 5.9% 10%;
+    --secondary:         240 3.7% 15.9%;
+    --secondary-foreground:0 0% 98%;
+    --muted:             240 3.7% 15.9%;
+    --muted-foreground:  240 5% 64.9%;
+    --accent:            240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive:       0 62.8% 30.6%;
+    --destructive-foreground:0 0% 98%;
+    --border:            240 3.7% 15.9%;
+    --input:             240 3.7% 15.9%;
+    --ring:              240 4.9% 83.9%;
+
+    /* -- Brand (slightly brighter in dark) -- */
+    --brand-from:        238 84% 72%;
+    --brand-to:          271 91% 72%;
+    --brand-mid:         255 86% 71%;
+
+    /* -- Status colors (dark) -- */
+    --status-pending:    240 5% 40%;
+    --status-running:    217 91% 65%;
+    --status-done:       142 71% 50%;
+    --status-error:      0 62.8% 50%;
+
+    /* -- Glassmorphism (dark) -- */
+    --glass-bg:          240 10% 8% / 0.75;
+    --glass-border:      240 3.7% 20% / 0.6;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* -- Utility classes -- */
+@layer utilities {
+  /* Brand gradient text */
+  .text-gradient-brand {
+    background: linear-gradient(
+      135deg,
+      hsl(var(--brand-from)),
+      hsl(var(--brand-to))
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Brand gradient background (buttons, badges) */
+  .bg-gradient-brand {
+    background: linear-gradient(
+      135deg,
+      hsl(var(--brand-from)),
+      hsl(var(--brand-to))
+    );
+  }
+
+  /* Progress bar gradient */
+  .bg-gradient-progress {
+    background: linear-gradient(
+      90deg,
+      hsl(var(--progress-from)),
+      hsl(var(--progress-to))
+    );
+  }
+
+  /* Glassmorphism card */
+  .glass-card {
+    background: hsl(var(--glass-bg));
+    backdrop-filter: blur(12px) saturate(1.2);
+    -webkit-backdrop-filter: blur(12px) saturate(1.2);
+    border: 1px solid hsl(var(--glass-border));
+  }
+
+  /* Gradient border (active input, running step) */
+  .border-gradient-brand {
+    border: 1.5px solid transparent;
+    background-clip: padding-box;
+    background-image:
+      linear-gradient(hsl(var(--background)), hsl(var(--background))),
+      linear-gradient(135deg, hsl(var(--brand-from)), hsl(var(--brand-to)));
+    background-origin: border-box;
+  }
+
+  /* Done status badge gradient */
+  .badge-done {
+    background: linear-gradient(
+      135deg,
+      hsl(142 71% 45% / 0.15),
+      hsl(142 71% 45% / 0.05)
+    );
+    border: 1px solid hsl(142 71% 45% / 0.3);
+    color: hsl(142 71% 35%);
+  }
+  .dark .badge-done {
+    color: hsl(142 71% 60%);
+  }
+
+  /* Hide scrollbar utility */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes kwFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

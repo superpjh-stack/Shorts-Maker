@@ -1,0 +1,75 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "mock_etag_5",
+  "pageInfo": {
+    "totalResults": 5,
+    "resultsPerPage": 10
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "etag_1",
+      "id": { "kind": "youtube#video", "videoId": "vid_001" },
+      "snippet": {
+        "publishedAt": "2026-01-15T10:00:00Z",
+        "channelId": "channel_001",
+        "title": "AI 트렌드 2026 #Shorts",
+        "description": "AI 트렌드 요약",
+        "channelTitle": "테크 채널",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "etag_2",
+      "id": { "kind": "youtube#video", "videoId": "vid_002" },
+      "snippet": {
+        "publishedAt": "2026-01-16T10:00:00Z",
+        "channelId": "channel_002",
+        "title": "GPT-5 요약 #Shorts",
+        "description": "GPT-5 핵심",
+        "channelTitle": "AI 뉴스",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "etag_3",
+      "id": { "kind": "youtube#video", "videoId": "vid_003" },
+      "snippet": {
+        "publishedAt": "2026-01-17T10:00:00Z",
+        "channelId": "channel_003",
+        "title": "Claude vs GPT #Shorts",
+        "description": "AI 비교",
+        "channelTitle": "비교 채널",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "etag_4",
+      "id": { "kind": "youtube#video", "videoId": "vid_004" },
+      "snippet": {
+        "publishedAt": "2026-01-18T10:00:00Z",
+        "channelId": "channel_004",
+        "title": "AI 코딩 체험 #Shorts",
+        "description": "AI 코딩 도구",
+        "channelTitle": "개발자 채널",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "etag_5",
+      "id": { "kind": "youtube#video", "videoId": "vid_005" },
+      "snippet": {
+        "publishedAt": "2026-01-19T10:00:00Z",
+        "channelId": "channel_005",
+        "title": "AI 그림 생성 #Shorts",
+        "description": "AI 아트 최신",
+        "channelTitle": "AI 아트",
+        "liveBroadcastContent": "none"
+      }
+    }
+  ]
+}
